@@ -126,9 +126,9 @@ UTF-8, no BOM. · UTF-8，无 BOM。
 
 ## License | 许可
 
-Source code under this repository is MIT (see `LICENSE`). Brand assets and site
+Source code is licensed under [MITNC-1.0](LICENSE). Brand assets and site
 copy remain property of Vertex Dimension.
-本仓库源代码采用 MIT（见 `LICENSE`）；品牌资产与站点文案归 Vertex Dimension 所有。
+本仓库源代码采用 [MITNC-1.0](LICENSE)；品牌资产与站点文案归 Vertex Dimension 所有。
 
 ---
 
